@@ -1,1 +1,1 @@
-# ism2411-capstone
+# ISM2411 Capstone — Finance Loan Analysis
